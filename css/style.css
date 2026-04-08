@@ -67,6 +67,16 @@ html {
     width: auto;
 }
 
+.top-info-bar {
+    font-size: 14px;
+}
+
+.top-info-bar a:hover {
+    text-decoration: underline;
+    color: #0d6efd;
+}
+
+
 .navbar {
     padding: 15px 0;
     font-family: "Space Grotesk", sans-serif;
@@ -180,6 +190,23 @@ html {
     height: 30px;
     background: var(--bs-white);
 }
+
+.trust-strip {
+    background: #1F3A32;
+  }
+  
+  .trust-strip img {
+    height: 40px;
+    margin-bottom: 8px;
+  }
+  
+  .trust-strip p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #CDAA58;
+    margin: 0;
+  }
+  
 
 
 /*** About ***/
